@@ -1,0 +1,5 @@
+{
+  "name": "claudia-themes",
+  "owner": { "name": "a23718408" },
+  "plugins": [{ "name": "claudia-white-dress", "source": "./" }]
+}
